@@ -44,10 +44,14 @@
 [![Languages & Frameworks](https://skillicons.dev/icons?i=java,spring,ts,js,python,react,nodejs,express,tailwind,jquery&theme=dark)](https://skillicons.dev)
 
 #### Databases, Cloud & Tools
-[![Databases & Tools](https://skillicons.dev/icons?i=mysql,mongodb,hibernate,firebase,supabase,docker,git,github,postman,figma,vscode,idea&theme=dark)](https://skillicons.dev)
+[![Databases & Tools](https://skillicons.dev/icons?i=mysql,mongodb,hibernate,firebase,supabase,vercel,docker,git,github,postman,figma,vscode,idea&theme=dark)](https://skillicons.dev)
 
 <br/>
 
+![Railway](https://img.shields.io/badge/Railway-282A36?style=for-the-badge&logo=railway&logoColor=BD93F9)
+![Vercel](https://img.shields.io/badge/Vercel-282A36?style=for-the-badge&logo=vercel&logoColor=F8F8F2)
+![Firebase](https://img.shields.io/badge/Firebase-282A36?style=for-the-badge&logo=firebase&logoColor=FFCA28)
+![Python](https://img.shields.io/badge/Python-282A36?style=for-the-badge&logo=python&logoColor=8BE9FD)
 ![JavaFX](https://img.shields.io/badge/JavaFX-282A36?style=for-the-badge&logo=openjdk&logoColor=FF5555)
 ![React Native](https://img.shields.io/badge/React_Native_/_Expo-282A36?style=for-the-badge&logo=expo&logoColor=8BE9FD)
 ![JWT](https://img.shields.io/badge/JWT_Auth-282A36?style=for-the-badge&logo=jsonwebtokens&logoColor=BD93F9)
